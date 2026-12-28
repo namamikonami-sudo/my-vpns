@@ -1,0 +1,13 @@
+name = "my-vpns"
+main = "worker.min.js"
+compatibility_date = "2026-05-26"
+
+# After deploy set the admin password in Cloudflare dashboard:
+#   Worker -> Settings -> Variables and Secrets -> Add -> Secret -> ADMIN
+# Optional: add a KV namespace bound as KV to keep users after a restart.
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[observability]
+enabled = true
